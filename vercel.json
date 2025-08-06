@@ -1,0 +1,5 @@
+{
+  "installCommand": "npm install --unsafe-perm",
+  "buildCommand": "npx hexo generate",
+  "outputDirectory": "public"
+}
